@@ -1,5 +1,5 @@
 Group members — OS CPU Scheduling Simulator (Option 1)
-Repository: https://github.com/I-fredericks/OS200-GroupWork-CPUScheduling
+Repository: https://github.com/I-fredericks/OS300-GroupWork-CPUScheduling
 
 1. Ako-Nnubeng Frederick
    Index number: 224IT02001296

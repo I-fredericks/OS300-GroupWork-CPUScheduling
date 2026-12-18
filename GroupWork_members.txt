@@ -1,0 +1,17 @@
+Group members — OS CPU Scheduling Simulator (Option 1)
+Repository: https://github.com/I-fredericks/OS200-GroupWork-CPUScheduling
+
+1. Ako-Nnubeng Frederick
+   Index number: 224IT02001296
+   GitHub username: I-fredericks
+   Module owned: Module 2 — Round Robin (settable quantum), Priority with aging
+
+2. Adu Albert Owusu
+   Index number: 224IT02001271
+   GitHub username: Albert5456
+   Module owned: Module 1 — FCFS, SJF (non-preemptive), SRTF
+
+3. Godbless Kusi Oduro
+   Index number: 224IT02001257
+   GitHub username: TODO (fill in)
+   Module owned: Module 3 — MLFQ, context-switch cost

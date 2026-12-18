@@ -12,9 +12,9 @@ table of metrics, and shows results visually with matplotlib.
 
 | Module | Algorithms | Owner (name + GitHub username) |
 |--------|------------|-------------------------------|
-| Module 1 | FCFS, SJF (non-preemptive), SRTF | TODO: Member 1 |
+| Module 1 | FCFS, SJF (non-preemptive), SRTF | Adu Albert Owusu (@Albert5456) |
 | Module 2 | Round Robin (settable quantum), Priority with aging | Ako-Nnubeng Frederick (@I-fredericks) |
-| Module 3 | MLFQ, context-switch cost | TODO: Member 3 |
+| Module 3 | MLFQ, context-switch cost | Godbless Kusi Oduro (username TODO) |
 | Shared | Input loading, comparison table, visual display, README | Split (visible in commit history) |
 
 Every member owns one module end to end: its code, its tests, and its part of

@@ -1,0 +1,15 @@
+2f0cc31 | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-12-18 14:10:05 +0000 | Fix repository links after GitHub rename to OS300
+bbd88bf | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-12-18 14:09:40 +0000 | Assign module owners: Albert module 1, Godbless module 3
+7ba2228 | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-12-18 14:09:39 +0000 | Add group members and repo-link deliverable files
+3abd4f5 | Albert5456 | albertowusuadz@gmail.com | 2026-12-08 12:13:19 +0000 | Merge pull request #1 from I-fredericks/module2-rr-priority
+a468912 | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-12-08 11:04:06 +0000 | Add module 2 ownership and extended RR/aging tests
+d1e9511 | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-11-22 22:58:07 +0000 | Add group project playbook: ownership, workflow, schedule, video, submission
+fce5d57 | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-11-22 22:48:14 +0000 | Fix bare pytest imports via root conftest.py
+4d14fa1 | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-11-22 22:45:14 +0000 | Pin pytest to tests directory
+7e06abe | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-11-22 21:28:15 +0000 | Correct hand-worked expectations: RR q4 queue order, FCFS gap waiting
+cf972cd | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-11-22 21:28:15 +0000 | Add Gantt and comparison charts, CLI with live parameter changes
+79e5088 | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-11-22 21:14:00 +0000 | Implement module 3: MLFQ and context-switch cost, hand-worked tests
+6654488 | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-11-22 21:13:32 +0000 | Implement module 2: Round Robin and priority with aging, hand-worked tests
+479659c | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-11-22 21:12:53 +0000 | Implement module 1: FCFS, SJF, SRTF with hand-worked tests
+aa297bf | Ako-Nnubeng Frederick | frederickakonnubeng@gmail.com | 2026-11-22 21:12:25 +0000 | Implement CSV process loader and shared metrics helpers
+3884b6f | I-frederick | frederickakonnubeng@gmail.com | 2026-11-22 20:58:06 +0000 | Initial scaffold: CPU scheduling simulator structure (Option 1)
